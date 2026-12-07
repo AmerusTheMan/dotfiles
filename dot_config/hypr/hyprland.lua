@@ -1,6 +1,8 @@
 -- CachyOS Hyprland Configuration
 
 require("monitors")
+require("monitor_vars")
+
 
 
 require("config.animations")
