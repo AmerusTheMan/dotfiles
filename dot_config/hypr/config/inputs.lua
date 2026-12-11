@@ -7,7 +7,8 @@ hl.config({
 		kb_layout =	'se',
 
         touchpad = {
-            natural_scroll = true
+            natural_scroll = true,
+            disable_while_typing = false
         },
     },
     cursor = {
